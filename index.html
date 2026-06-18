@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<title>Dinopedia</title>
+
+<script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+
+<body class="bg-green-100 min-h-screen p-8">
+
+<h1 class="text-4xl font-bold text-center mb-8">
+🦖 Dinopedia
+</h1>
+
+<div class="max-w-xl mx-auto bg-white p-6 rounded-lg shadow">
+
+<form id="formDino">
+
+<input
+id="nombre"
+class="w-full border p-2 mb-3"
+placeholder="Nombre del dinosaurio"
+required
+>
+
+<input
+id="periodo"
+class="w-full border p-2 mb-3"
+placeholder="Periodo"
+required
+>
+
+<input
+id="alimentacion"
+class="w-full border p-2 mb-3"
+placeholder="Alimentación"
+required
+>
+
+<input
+id="altura"
+type="number"
+class="w-full border p-2 mb-3"
+placeholder="Altura"
+required
+>
+
+<input
+id="imagen"
+class="w-full border p-2 mb-3"
+placeholder="URL Imagen"
+required
+>
+
+<button
+class="bg-green-600 text-white px-4 py-2 rounded w-full"
+>
+Guardar Dinosaurio
+</button>
+
+</form>
+
+</div>
+
+<div
+id="contenedor"
+class="grid md:grid-cols-3 gap-4 mt-8"
+></div>
+
+<script src="app.js"></script>
+
+</body>
+</html>
